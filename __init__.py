@@ -1,18 +1,5 @@
-"""Marketing skills. Importing this package registers every tool with ``@skill``."""
+"""Persistence layer (SQLAlchemy)."""
 
-from amplora.skills import (  # noqa: F401
-    ads,
-    analytics,
-    audience,
-    campaign,
-    community,
-    content,
-    cro,
-    email,
-    experiments,
-    publishing,
-    reporting,
-    research,
-    seo,
-    social,
-)
+from amplora.storage.repository import Repository
+
+__all__ = ["Repository"]

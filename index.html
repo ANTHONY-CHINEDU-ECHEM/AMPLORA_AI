@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amplora · Marketing agent</title>
+  <meta name="description" content="Amplora, the autonomous AI agent for digital marketing.">
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#/overview">
+        <img src="/static/logo.svg" alt="" width="34" height="34">
+        <span>Amplora</span>
+      </a>
+      <nav>
+        <a href="#/overview" data-route="overview"><span class="ico">◧</span>Overview</a>
+        <a href="#/agent" data-route="agent"><span class="ico">✦</span>Agent</a>
+        <a href="#/campaigns" data-route="campaigns"><span class="ico">◎</span>Campaigns</a>
+        <a href="#/studio" data-route="studio"><span class="ico">▤</span>Skill studio</a>
+        <a href="#/analytics" data-route="analytics"><span class="ico">▥</span>Analytics</a>
+        <a href="#/approvals" data-route="approvals"><span class="ico">✓</span>Approvals<b id="badge-approvals" class="pill hidden">0</b></a>
+        <a href="#/library" data-route="library"><span class="ico">❒</span>Library</a>
+        <a href="#/settings" data-route="settings"><span class="ico">⚙</span>Settings</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div id="mode-chip" class="chip">loading</div>
+        <div id="provider-chip" class="muted small"></div>
+      </div>
+    </aside>
+    <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+  </div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

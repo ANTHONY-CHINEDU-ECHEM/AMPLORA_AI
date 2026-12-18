@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<style>
+  :root { --ink:#18181b; --muted:#71717a; --line:#e4e4e7; --bg:#fafafa; --accent:#ff6a3d; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 32px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  .eyebrow { text-transform: uppercase; letter-spacing:.12em; font-size:12px; color:var(--muted); }
+  h1 { font-size: 34px; margin: 8px 0 4px; letter-spacing:-.02em; }
+  h2 { font-size: 20px; margin: 40px 0 16px; }
+  .tiles { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap:12px; }
+  .tile { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .tile .k { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }
+  .tile .v { font-size:24px; font-weight:700; margin-top:6px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  table { width:100%; border-collapse: collapse; font-size:14px; }
+  th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  ul { padding-left: 18px; line-height:1.7; }
+  .narrative { font-size:16px; line-height:1.7; border-left:3px solid var(--accent); padding-left:16px; }
+  footer { margin-top:48px; color:var(--muted); font-size:12px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
+  @media print { body { background:#fff; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">{{ brand }} &middot; Marketing report</div>
+    <h1>{{ title }}</h1>
+    <div class="eyebrow">
+      {% if r.period %}{{ r.period.start }} to {{ r.period.end }} &middot; {% endif %}Generated {{ generated }}
+    </div>
+  </header>
+
+  <section class="tiles" aria-label="Headline KPIs">
+    <div class="tile"><div class="k">Spend</div><div class="v">{{ money(r.overall.spend) }}</div></div>
+    <div class="tile"><div class="k">Conversions</div><div class="v">{{ "{:,.0f}".format(r.overall.conversions) }}</div></div>
+    <div class="tile"><div class="k">CPA</div><div class="v">{{ money(r.overall.cpa) }}</div></div>
+    <div class="tile"><div class="k">ROAS</div><div class="v">{{ r.overall.roas if r.overall.roas else "n/a" }}{% if r.overall.roas %}x{% endif %}</div></div>
+    <div class="tile"><div class="k">CTR</div><div class="v">{{ pct(r.overall.ctr) }}</div></div>
+    <div class="tile"><div class="k">CVR</div><div class="v">{{ pct(r.overall.cvr) }}</div></div>
+  </section>
+
+  {% if narrative %}
+  <h2>Executive summary</h2>
+  <p class="narrative">{{ narrative }}</p>
+  {% endif %}
+
+  <h2>Key insights</h2>
+  <div class="card"><ul>{% for i in r.insights %}<li>{{ i }}</li>{% else %}<li>No material insights detected.</li>{% endfor %}</ul></div>
+
+  <h2>Channel mix</h2>
+  <div class="grid2">
+    <div class="card"><div class="eyebrow">Spend by channel</div>{{ spend_chart | safe }}</div>
+    <div class="card"><div class="eyebrow">Conversions by channel</div>{{ conv_chart | safe }}</div>
+  </div>
+
+  <h2>Channel performance</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Channel</th><th>Spend</th><th>Share</th><th>Clicks</th><th>CTR</th><th>Conv.</th><th>CPA</th><th>ROAS</th></tr></thead>
+      <tbody>
+      {% for c in r.by_channel %}
+        <tr><td>{{ c.channel }}</td><td>{{ money(c.spend) }}</td><td>{{ pct(c.spend_share) }}</td><td>{{ "{:,.0f}".format(c.clicks) }}</td>
+        <td>{{ pct(c.ctr) }}</td><td>{{ "{:,.0f}".format(c.conversions) }}</td><td>{{ money(c.cpa) }}</td><td>{{ c.roas if c.roas else "n/a" }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if r.anomalies %}
+  <h2>Anomalies</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Date</th><th>Channel</th><th>Metric</th><th>Value</th><th>Median</th><th>Direction</th></tr></thead>
+      <tbody>
+      {% for a in r.anomalies %}
+        <tr><td>{{ a.date }}</td><td>{{ a.channel }}</td><td>{{ a.metric }}</td><td>{{ a.value }}</td><td>{{ a.median }}</td><td>{{ a.direction }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <footer>Prepared by Amplora. Figures are computed directly from the supplied data.</footer>
+</main>
+</body>
+</html>
