@@ -1,0 +1,11 @@
+# Campaign brief for `amplora campaign examples/campaign_brief.yaml`
+name: Spring Cohort Launch
+objective: signups
+product: Data Analytics Bootcamp, spring cohort
+audience: UK career changers aged 25 to 40 who are curious about data roles
+budget: 8000
+currency: GBP
+weeks: 6
+channels: [Google Search, Meta, LinkedIn, Email, Instagram]
+landing_page: https://kestrel.example/analytics
+generate_assets: true

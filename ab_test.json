@@ -1,0 +1,8 @@
+{
+  "control": {"name": "Current pricing page", "visitors": 12480, "conversions": 499},
+  "treatments": [
+    {"name": "Annual plan first", "visitors": 12512, "conversions": 576},
+    {"name": "Social proof above fold", "visitors": 12466, "conversions": 531}
+  ],
+  "alpha": 0.05
+}

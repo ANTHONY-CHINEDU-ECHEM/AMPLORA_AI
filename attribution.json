@@ -1,0 +1,13 @@
+{
+  "journeys": [
+    {"path": ["Google Search", "Email"], "converted": true, "value": 2950},
+    {"path": ["Meta", "Google Search", "Email"], "converted": true, "value": 2950},
+    {"path": ["LinkedIn", "Email"], "converted": true, "value": 3400},
+    {"path": ["Meta"], "converted": false},
+    {"path": ["TikTok", "Meta"], "converted": false},
+    {"path": ["Meta", "Google Search"], "converted": true, "value": 2950},
+    {"path": ["Google Search"], "converted": false},
+    {"path": ["LinkedIn"], "converted": false}
+  ],
+  "include_markov": true
+}

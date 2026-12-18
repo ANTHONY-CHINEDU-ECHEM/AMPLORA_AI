@@ -1,0 +1,45 @@
+# Example brand kit for a fictional company. Copy and edit for your own brand.
+# Every field is optional; Amplora injects this into every prompt and compliance check.
+name: Kestrel Data School
+tagline: Job-ready data skills in twelve weeks
+description: >
+  Kestrel Data School runs live, mentor-led online bootcamps in data analytics and
+  machine learning for career changers across the United Kingdom.
+website: https://kestrel.example
+industry: Online education
+audience: UK career changers aged 25 to 40 moving into data roles
+value_propositions:
+  - Live cohort teaching with industry mentors
+  - Portfolio of real-world projects reviewed by hiring managers
+  - Flexible evening and weekend schedule
+products:
+  - name: Data Analytics Bootcamp
+    description: Twelve-week live bootcamp covering SQL, Python, Power BI and statistics.
+    price: "£2,950"
+    url: https://kestrel.example/analytics
+    benefits: [Portfolio projects, Career coaching, Lifetime alumni community]
+  - name: Machine Learning Accelerator
+    description: Eight-week advanced programme for working analysts.
+    price: "£3,400"
+competitors: [Generic Bootcamp Co, Self-paced MOOC platforms]
+voice:
+  tone: [warm, expert, encouraging, plain-spoken]
+  do: [Use plain English, Lead with learner outcomes, Show real project examples]
+  dont: [Promise jobs or salaries, Use hype words, Shame people for career changes]
+  banned_words: [guaranteed job, rockstar, ninja, revolutionary]
+  preferred_terms:
+    students: learners
+    cheap: affordable
+  reading_ease_target: 60
+  max_sentence_words: 24
+  use_emoji: false
+  spelling: British
+compliance:
+  regions: [UK]
+  regulated_sector: null
+  required_disclaimers: []
+  company_address: Kestrel Data School, 1 Example Street, Manchester, M1 1AA
+social_handles:
+  linkedin: kestrel-data-school
+  instagram: kestreldata
+default_hashtags: [KestrelData]

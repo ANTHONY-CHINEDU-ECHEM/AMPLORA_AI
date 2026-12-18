@@ -1,0 +1,10 @@
+{
+  "total_budget": 10000,
+  "objective": "conversions",
+  "channels": [
+    {"channel": "Google Search", "cpa": 38, "saturation_spend": 4500},
+    {"channel": "Meta", "cpa": 52, "saturation_spend": 4000},
+    {"channel": "LinkedIn", "cpa": 115, "saturation_spend": 2500, "min_spend": 1000},
+    {"channel": "TikTok", "cpa": 70, "saturation_spend": 2000, "max_spend": 1500}
+  ]
+}
