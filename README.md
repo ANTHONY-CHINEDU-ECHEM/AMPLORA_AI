@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="docs/assets/banner.png" alt="Amplora banner" width="100%">
+  <img width="3200" height="1120" alt="banner" src="https://github.com/user-attachments/assets/e8daf1b4-e572-40e9-b5ff-cb023c78c503" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/badge_python.png" alt="Python versions" height="28">
-  <img src="docs/assets/badge_license.png" alt="MIT license" height="28">
-  <img src="docs/assets/badge_tests.png" alt="Tests passing" height="28">
-  <img src="docs/assets/badge_coverage.png" alt="Test coverage" height="28">
-  <img src="docs/assets/badge_providers.png" alt="Seven LLM providers" height="28">
-  <img src="docs/assets/badge_skills.png" alt="Forty five skills" height="28">
-  <img src="docs/assets/badge_fastapi.png" alt="FastAPI" height="28">
-  <img src="docs/assets/badge_style.png" alt="Code style ruff" height="28">
+  <img width="358" height="56" alt="badge_python" src="https://github.com/user-attachments/assets/e531668f-8373-4862-9173-df904aa49f21">
+  <img width="226" height="56" alt="badge_license" src="https://github.com/user-attachments/assets/d7f769cc-aef3-418f-932f-659daaa790a8">
+  <img width="248" height="56" alt="badge_tests" src="https://github.com/user-attachments/assets/8761a41c-324b-4d78-9048-a9bae076f4fe">
+  <img width="262" height="56" alt="badge_coverage" src="https://github.com/user-attachments/assets/2d1678df-28a7-4242-a415-33ea6ecfcac5">
+  <img width="276" height="56" alt="badge_providers" src="https://github.com/user-attachments/assets/e07fed6d-6ac4-4d2e-bca8-6013751dba1d">
+  <img width="182" height="56" alt="badge_skills" src="https://github.com/user-attachments/assets/aed9297e-7754-44e7-80ae-07c6eef92bd7">
+  <img width="220" height="56" alt="badge_fastapi" src="https://github.com/user-attachments/assets/680a39b2-8a89-4542-84a8-e45fb1656712">
+  <img width="262" height="56" alt="badge_style" src="https://github.com/user-attachments/assets/626d4ad0-2113-41a2-b791-d08d92428e0e">
 </p>
 
 <p align="center">
@@ -90,22 +90,22 @@ Give Amplora a goal in plain English, such as *"Plan a six week launch for our s
 The dashboard ships inside the package, needs no build step and opens at `http://127.0.0.1:8000` after `amplora serve`.
 
 <p align="center">
-  <img src="docs/assets/dashboard_overview.png" alt="Amplora dashboard overview" width="100%">
+  <img width="2880" height="1800" alt="dashboard_overview" src="https://github.com/user-attachments/assets/2516693b-b9e8-4863-823b-4d73f82ebd65" />
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/dashboard_agent.png" alt="Agent console with live step trace"><br><sub><b>Agent console.</b> Give a goal and watch each tool call and result stream in.</sub></td>
-    <td width="50%"><img src="docs/assets/dashboard_campaign.png" alt="Campaign autopilot plan"><br><sub><b>Campaign autopilot.</b> Strategy, budget split, KPI targets, channel roles and timeline.</sub></td>
+    <td width="50%"><img width="2880" height="2118" alt="dashboard_agent" src="https://github.com/user-attachments/assets/3abec8d5-ef25-4bb2-a63e-36d4cae840d6"><br><sub><b>Agent console.</b> Give a goal and watch each tool call and result stream in.</sub></td>
+    <td width="50%"><img width="2880" height="1800" alt="dashboard_campaign" src="https://github.com/user-attachments/assets/7be9b12a-6c9d-4415-b6a4-a88346e97b76"><br><sub><b>Campaign autopilot.</b> Strategy, budget split, KPI targets, channel roles and timeline.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/dashboard_analytics.png" alt="Analytics view with KPIs and channel performance"><br><sub><b>Analytics.</b> Upload a CSV for KPIs, insights, charts and anomalies.</sub></td>
-    <td width="50%"><img src="docs/assets/dashboard_approvals.png" alt="Approval queue"><br><sub><b>Approvals.</b> Every publish, send and schedule action waits for a decision.</sub></td>
+    <td width="50%"><img width="2880" height="1800" alt="dashboard_analytics" src="https://github.com/user-attachments/assets/97defeb7-5396-4eef-ab26-6b558c4eda3b"><br><sub><b>Analytics.</b> Upload a CSV for KPIs, insights, charts and anomalies.</sub></td>
+    <td width="50%"><img width="2880" height="1800" alt="dashboard_approvals" src="https://github.com/user-attachments/assets/c06bfcec-dc0b-4456-8414-b277c1aeb41d"><br><sub><b>Approvals.</b> Every publish, send and schedule action waits for a decision.</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="docs/assets/dashboard_studio.png" alt="Skill studio running an SEO audit" width="70%"><br>
+  <img width="1644" height="2598" alt="dashboard_studio" src="https://github.com/user-attachments/assets/94e566b9-03ec-4b8e-96c0-a9288d1536a9" ><br>
   <sub><b>Skill studio.</b> Forms are generated from each skill's schema. Shown here: an SEO audit of the sample landing page.</sub>
 </p>
 
@@ -171,7 +171,7 @@ flowchart TB
 ```
 
 <p align="center">
-  <img src="docs/assets/agent_loop.png" alt="How an Amplora run works" width="100%">
+  <img width="3200" height="1294" alt="agent_loop" src="https://github.com/user-attachments/assets/ce3df44f-57a2-4c8f-a0f0-3a3278de78d9">
 </p>
 
 **Layers at a glance**
@@ -232,7 +232,7 @@ AMPLORA_OPENAI_API_KEY=your_key
 ### Command line
 
 <p align="center">
-  <img src="docs/assets/cli_run.png" alt="Agent run in the terminal" width="100%">
+  <img width="3000" height="1308" alt="cli_run" src="https://github.com/user-attachments/assets/56a5faca-11ec-485d-ab6a-1105ed4260c5">
 </p>
 
 <table>
@@ -255,7 +255,7 @@ AMPLORA_OPENAI_API_KEY=your_key
 Deterministic skills return precise, reproducible results:
 
 <p align="center">
-  <img src="docs/assets/cli_analytics.png" alt="Budget optimisation and A/B test results in the terminal" width="100%">
+  <img width="3000" height="1134" alt="cli_analytics" src="https://github.com/user-attachments/assets/1128dc47-9cb4-4425-a53a-74dc910733e3">
 </p>
 
 The full command reference is in [docs/cli.md](docs/cli.md).
@@ -315,7 +315,7 @@ for action in pending:
 ## Skills
 
 <p align="center">
-  <img src="docs/assets/capabilities.png" alt="Forty five skills across the marketing stack" width="100%">
+  <img width="3200" height="1600" alt="capabilities" src="https://github.com/user-attachments/assets/37f1ffa9-8a7b-4357-8465-c1936763f13b">
 </p>
 
 <table>
@@ -339,7 +339,7 @@ Every parameter of every skill is documented in [docs/skills.md](docs/skills.md)
 ## Providers
 
 <p align="center">
-  <img src="docs/assets/providers.png" alt="Supported LLM providers" width="100%">
+  <img width="3200" height="844" alt="providers" src="https://github.com/user-attachments/assets/4bf215e8-ddec-44f2-bc63-3dbb67a07603">
 </p>
 
 <table>
